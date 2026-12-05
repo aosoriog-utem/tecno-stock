@@ -1,0 +1,137 @@
+[
+ {
+  "id": "CP04",
+  "ok": true,
+  "obtained": "Redirige a login.php con \"Debe iniciar sesión para continuar.\""
+ },
+ {
+  "id": "CP02",
+  "ok": true,
+  "obtained": "Mensaje \"Correo o contraseña incorrectos.\""
+ },
+ {
+  "id": "CP03",
+  "ok": true,
+  "obtained": "Mensaje \"El usuario se encuentra desactivado...\""
+ },
+ {
+  "id": "CP01",
+  "ok": true,
+  "obtained": "Ingresa al Panel con \"Bienvenido/a, Encargado de Inventario.\""
+ },
+ {
+  "id": "CP22",
+  "ok": true,
+  "obtained": "Panel lista CAB-002, CAR-002, PER-002 en rojo; menú muestra \"3 con stock bajo\""
+ },
+ {
+  "id": "CP09",
+  "ok": true,
+  "obtained": "9 productos activos listados"
+ },
+ {
+  "id": "CP10",
+  "ok": true,
+  "obtained": "\"hdmi\" → 1 (CAB-002); \"CAR-\" → 2 (CAR-001, CAR-002)"
+ },
+ {
+  "id": "CP11",
+  "ok": true,
+  "obtained": "\"Audio\" → AUD-001 y AUD-002"
+ },
+ {
+  "id": "CP26",
+  "ok": true,
+  "obtained": "Búsqueda ' OR 1=1 -- devuelve 0 resultados, sin error"
+ },
+ {
+  "id": "CP05",
+  "ok": true,
+  "obtained": "Registrado (código pasado a mayúsculas); movimiento \"ENTRADA 20 Stock inicial\""
+ },
+ {
+  "id": "CP06",
+  "ok": true,
+  "obtained": "Mensaje \"Ya existe un producto con el código CAB-001.\""
+ },
+ {
+  "id": "CP07",
+  "ok": true,
+  "obtained": "El formulario no se envía; campo precio marcado en rojo"
+ },
+ {
+  "id": "CP08",
+  "ok": true,
+  "obtained": "Servidor rechaza: \"El precio debe ser un número entero mayor o igual a 0.\""
+ },
+ {
+  "id": "CP12",
+  "ok": true,
+  "obtained": "AUD-002 actualizado: precio $22.990 y nueva descripción"
+ },
+ {
+  "id": "CP13",
+  "ok": true,
+  "obtained": "Aparece campo \"motivo\"; movimiento \"AJUSTE 2 35->33 Ajuste manual: conteo físico\""
+ },
+ {
+  "id": "CP17",
+  "ok": true,
+  "obtained": "Stock de CAB-002 pasa de 4 a 14 y sale de las alertas"
+ },
+ {
+  "id": "CP18",
+  "ok": true,
+  "obtained": "Stock de AUD-001 pasa de 18 a 15"
+ },
+ {
+  "id": "CP19",
+  "ok": true,
+  "obtained": "No se envía; mensaje \"Stock insuficiente: solo hay 1 unidad(es).\""
+ },
+ {
+  "id": "CP20",
+  "ok": true,
+  "obtained": "Servidor rechaza \"Stock insuficiente: PER-002 tiene 1 unidad(es)...\"; stock sigue en 1"
+ },
+ {
+  "id": "CP21",
+  "ok": true,
+  "obtained": "Cantidad 0 y -2 rechazadas; todos los movimientos tienen fecha y usuario"
+ },
+ {
+  "id": "CP23",
+  "ok": true,
+  "obtained": "Aviso \"Alerta: PER-001 quedó bajo su stock mínimo (5).\""
+ },
+ {
+  "id": "CP14",
+  "ok": true,
+  "obtained": "ALM-001 queda inactivo; su historial se conserva"
+ },
+ {
+  "id": "CP15",
+  "ok": true,
+  "obtained": "Sin botón eliminar; POST forzado responde \"...no puede eliminarse, solo desactivarse.\""
+ },
+ {
+  "id": "CP16",
+  "ok": true,
+  "obtained": "TST-001 (sin movimientos) eliminado"
+ },
+ {
+  "id": "CP24",
+  "ok": true,
+  "obtained": "Categoría \"Gaming\" creada y disponible en el formulario de productos"
+ },
+ {
+  "id": "CP25",
+  "ok": true,
+  "obtained": "Mensaje \"No se puede desactivar: la categoría tiene 3 producto(s) activo(s)...\""
+ },
+ {
+  "id": "CP27",
+  "ok": true,
+  "obtained": "El nombre se muestra como texto; no se ejecuta el script"
+ }
+]
