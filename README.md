@@ -74,27 +74,12 @@ tecnostock/
 │   └── crear_usuario.php          Crear usuario / cambiar contraseña por consola
 ├── tests/e2e.mjs          Pruebas funcionales automatizadas (27 casos)
 └── docs/
-    ├── 1_analisis_requerimientos.md
     ├── 2_modelo_datos.md
     ├── 3_pruebas.md
-    ├── 4_guion_video.md
     └── evidencias/
 ```
 
-## Reglas de negocio implementadas
-
-| Regla | BD | PHP | JS |
-|---|---|---|---|
-| Código de producto único | `UNIQUE` | ✔ | — |
-| Precio, stock y cantidades no negativos | `CHECK` | ✔ | ✔ |
-| Movimiento con fecha, tipo, cantidad, producto y usuario | `NOT NULL` + FK | ✔ | — |
-| Una salida no deja stock bajo cero | `CHECK` | ✔ (transacción + `FOR UPDATE`) | ✔ |
-| Producto con movimientos se desactiva, no se elimina | FK `RESTRICT` | ✔ | ✔ |
-| Stock se actualiza automáticamente | — | ✔ (misma transacción) | vista previa |
-
 ## Documentación
 
-- [Análisis y requerimientos](docs/1_analisis_requerimientos.md)
 - [Modelo de datos (ER, diccionario, normalización)](docs/2_modelo_datos.md)
 - [Pruebas y calidad](docs/3_pruebas.md)
-- [Guion del video](docs/4_guion_video.md)
